@@ -37,7 +37,7 @@ export default function App(){
 
  useEffect(()=>localStorage.setItem('studyflow-data',JSON.stringify(data)),[data]);
  useEffect(()=>{if(!running)return;const id=setInterval(()=>setSeconds(s=>s+1),1000);return()=>clearInterval(id)},[running]);
- useEffect(()=>{if(editorRef.current)editorRef.current.innerHTML=selectedContent.html||''},[contentDate]);
+ useEffect(()=>{if(page==='content'&&editorRef.current)editorRef.current.innerHTML=selectedContent.html||''},[contentDate,page]);
  useEffect(()=>{setFontSize(data.contentFontSize||18)},[data.contentFontSize]);
 
  const update=x=>setData(old=>({...old,...x}));
