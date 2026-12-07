@@ -4,7 +4,7 @@ import { BookOpen, CalendarDays, ChevronLeft, ChevronRight, GraduationCap, Layou
 const starter = [
   { id: 'english', name: 'Daily English', note: '语言 · 每日积累', color: 'blue' },
   { id: 'history', name: '中国历史与文化', note: '人文 · 建立知识体系', color: 'gold' },
-  { id: 'coding', name: 'AI & Coding', note: '技术 · 动手实践', color: 'purple' },
+  { id: 'coding', name: '古典音乐', note: '艺术 · 聆听与鉴赏', color: 'purple' },
   { id: 'finance', name: '金融与投资研究', note: '研究 · 独立判断', color: 'green' }
 ];
 const pad = n => String(n).padStart(2, '0');
