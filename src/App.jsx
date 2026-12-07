@@ -1,4 +1,4 @@
-import {useEffect,useMemo,useRef,useState} from 'react';
+import React, {useEffect,useMemo,useRef,useState} from 'react';
 import {BookOpen,Brain,CalendarDays,Check,Clock3,Flame,GraduationCap,LayoutDashboard,ListChecks,Pause,Play,Plus,RotateCcw,Sparkles,SquareCheckBig,Target,TrendingUp,FileText,Highlighter,Minus,Type,MessageSquareText,ChevronRight,Save} from 'lucide-react';
 
 const starter=[
